@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Love Card 💗</title>
+
+<style>
+
+/* PAGE DESIGN */
+body {
+  background: #a1a1a1;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 30px 15px;
+  color: #fff2f6;
+}
+
+/* MAIN CARD */
+.card {
+  background: #ffd1fc;
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 35px 20px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #222222;
+}
+
+/* TITLE */
+h1 {
+  color: #ed8eaf;
+  font-size: 30px;
+}
+
+p {
+  color: #b96e89;
+  font-size: 17px;
+}
+
+/* BUTTONS */
+button {
+  background: #ffc4d8;
+  color: #1f1f1f;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+button:hover {
+  background: #f49bbd;
+  transform: scale(1.05);
+}
+
+/* HIDDEN MESSAGE */
+#loveMessage {
+  display: none;
+  margin-top: 25px;
+  animation: pop 0.6s ease;
+}
+
+/* POP ANIMATION */
+@keyframes pop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+
+  80% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* STICKERS */
+.sticker {
+  font-size: 35px;
+  margin: 10px;
+  cursor: pointer;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+
+.sticker:hover {
+  transform: rotate(15deg) scale(1.3);
+}
+
+/* POP-UP STICKER */
+#surprise {
+  font-size: 25px;
+  margin-top: 20px;
+  min-height: 35px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h1>My Message For You</h1>
+
+  <p>เค้ามีอะไรจะให้เธอด้วย</p>
+
+  <div style="font-size:60px;">💌</div>
+
+  <button onclick="openCard()">
+    Click here
+
+  <div id="loveMessage">
+
+    <h2>วันนี้เธอเก่งมากเลยที่รัก💕</h2>
+
+    <p>
+      รีบกลับบ้านไปพักผ่อนนะ เค้าเป็นห่วง 🐰 
+    </p>
+
+    <div id="surprise"></div>
+
+  </div>
+
+</div>
+
+<script>
+
+// OPEN THE LOVE CARD
+function openCard() {
+  document.getElementById("loveMessage")
+  .style.display = "block";
+}
+
+// SHOW A MESSAGE WHEN A STICKER IS CLICKED
+function showSticker(message) {
+  document.getElementById("surprise")
+  .innerHTML = message;
+}
+
+</script>
+
+</body>
+</html>
